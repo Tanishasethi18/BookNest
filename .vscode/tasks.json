@@ -1,0 +1,42 @@
+
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Prepare BookNest",
+            "type": "shell",
+            "command": "mvn",
+            "args": [
+                "compile",
+                "dependency:copy-dependencies",
+                "-DoutputDirectory=target/dependency"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Run BookNest",
+            "type": "process",
+            "command": "java",
+            "args": [
+                "-cp",
+                "target/classes;target/dependency/*",
+                "Main"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "dependsOn": [
+                "Prepare BookNest"
+            ],
+            "dependsOrder": "sequence",
+            "problemMatcher": [],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        }
+    ]
+}

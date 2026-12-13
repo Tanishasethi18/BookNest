@@ -1,0 +1,14 @@
+repository\BookRepository.class
+service\StudentService.class
+service\BookService.class
+util\DBConnection.class
+TestDB.class
+service\ExchangeRequestService.class
+Main.class
+TestStudent.class
+model\Student.class
+model\ExchangeRequest.class
+model\Book.class
+repository\ExchangeRequestRepository.class
+repository\StudentRepository.class
+TestExchangeRequest.class
